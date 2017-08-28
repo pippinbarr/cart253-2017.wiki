@@ -1,1 +1,2 @@
 - [[Course Outline]]
+- [[Class Schedule]]
