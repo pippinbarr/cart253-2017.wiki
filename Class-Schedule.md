@@ -1,0 +1,219 @@
+## Week 01
+
+### Readings
+
+* _Learning Processing_, Chapter 1: Pixels
+* _Learning Processing_, Chapter 2: Processing
+* _Learning Processing_, Chapter 3: Interaction
+
+### Lecture
+
+* Welcome
+* Introduction to GitHub
+* Introduction to Processing
+
+---
+
+## Week 02
+
+### Readings
+
+* _Learning Processing_, Chapter 4: Variables
+* _Learning Processing_, Chapter 5: Conditionals
+
+### Lecture
+
+* Working with your own GitHub repository
+* Variables
+* Conditionals (including switch statements)
+
+### Weekly exercise 01
+
+* TBD
+
+---
+
+## Week 03
+
+### Readings
+
+* _Learning Processing_, Chapter 6: Loops
+* _Learning Processing_, Chapter 7: Functions
+
+### Lecture
+
+* Working with GitHub branches
+* Loops
+* Functions
+
+### Weekly exercise 02
+
+* TBD
+
+---
+
+## Week 04
+
+### Readings
+
+* _Learning Processing_, Chapter 8: Objects
+* _Learning Processing_, Chapter 10: Algorithms
+
+### Lecture
+
+* Classes and Objects
+* Object-oriented programming
+* Algorithms and program design
+
+### Weekly exercise 03
+
+* TBD
+
+---
+
+## Week 05
+
+### Readings
+
+* _Learning Processing_, Chapter 11: Debugging
+* Review the chapters already covered
+
+### Lecture
+
+* Debugging
+* Reviewing the course to date
+
+---
+
+## Week 06
+
+### Readings
+
+* _Learning Processing_, Chapter 9: Arrays
+
+
+### Lecture
+
+* Arrays
+
+### Weekly exercise 04
+
+* TBD
+
+### Mid-term project due today
+
+
+---
+
+## Week 07
+
+### Readings
+
+* _Learning Processing_, Chapter 13: Mathematics
+* _Learning Processing_, Chapter 14: Translation and Rotation
+
+### Lecture
+
+* Mathematics, Translation and Rotation
+
+### Weekly exercise 05
+
+* TBD
+
+### Final project assigned
+
+* Concept and technical pitch due next week
+
+---
+
+## Week 08
+
+### Readings
+
+* _Learning Processing_, Chapter 12: Libraries
+* _Learning Processing_, Chapter 15: Images
+
+### Lecture
+
+* Introduction to libraries
+* Images
+
+### Weekly exercise 06
+
+* TBD
+
+---
+
+## Week 09
+
+### Readings
+
+* _Learning Processing_, Chapter 17: Text
+
+### Lecture
+
+* Text
+
+### Weekly exercise 07
+
+* TBD
+
+### Final project concept and technical pitch due today
+
+---
+
+## Week 10
+
+### Readings
+
+* _Learning Processing_, Chapter 20: Sound
+* _Learning Processing_, Chapter 21: Exporting
+
+### Lecture
+
+* Sound and Exporting
+
+### Weekly exercise 8
+
+* TBD
+---
+
+## Week 11
+
+### Readings
+
+_None_
+
+### Lecture
+
+_None_
+
+---
+
+## Week 12
+
+### Readings
+
+_None_
+
+### Lecture
+
+_None_
+
+---
+
+## Week 13
+
+### Readings
+
+_None_
+
+### Lecture
+
+* Final project presentations
+
+---
+
+## Week 14
+
+### Final project due today
