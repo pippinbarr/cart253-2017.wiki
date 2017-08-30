@@ -1,0 +1,1 @@
+This page will contain descriptions of exercises for the course as well as links to your submissions.
