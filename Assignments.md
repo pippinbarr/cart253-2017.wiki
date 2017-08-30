@@ -1,0 +1,1 @@
+This page will contain descriptions of the mid-term and final assignments once they're available, as well as links to your submissions.
