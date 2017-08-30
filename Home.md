@@ -1,2 +1,16 @@
-- [[Course Outline]]
-- [[Class Schedule]]
+# CART 253 A/B: Creative Computation I : The Wiki
+
+This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track of useful information for us all. Importantly, it's editable by everyone in the class (once you log into your GitHub account). Be kind.
+
+## Contents
+
+### [[Course Outline]] and [[Class Schedule]]
+### [Slides](https://github.com/pippinbarr/cart253-2017/tree/master/slides)
+### [[People]]
+### [[Tutorials]]
+### [[Exercises]] and [[Assignments]]
+
+## Problems?
+If there's something wrong on this page or other pages on the Wiki you can either:
+* Go to the [Issues](../../issues) tab at the top of the page and register an issue, or
+* Email Pippin at pippin.barr@concordia.ca
