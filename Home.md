@@ -12,5 +12,5 @@ This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track o
 
 ## Problems?
 If there's something wrong on this page or other pages on the Wiki you can either:
-* Go to the [Issues](../../issues) tab at the top of the page and register an issue, or
+* Go to the [Issues](http://www.github.com/pippinbarr/cart253-2017/issues/) tab at the top of the page and register an issue, or
 * Email Pippin at pippin.barr@concordia.ca
