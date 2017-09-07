@@ -5,7 +5,7 @@
 ## Logistics
 
 __Grade:__ 2.5% of final grade.  
-__Due:__ Before class on week of 25 September 2017.
+__Due:__ After class on week of 25 September 2017.
 
 ## Exercise Focus
 
