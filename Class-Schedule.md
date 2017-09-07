@@ -2,9 +2,9 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 1: Pixels
-* _Learning Processing_, Chapter 2: Processing
-* _Learning Processing_, Chapter 3: Interaction
+* _[[Learning Processing]]_, Chapter 1: Pixels
+* _[[Learning Processing]]_, Chapter 2: Processing
+* _[[Learning Processing]]_, Chapter 3: Interaction
 
 ### Lecture
 
@@ -18,8 +18,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 4: Variables
-* _Learning Processing_, Chapter 5: Conditionals
+* _[[Learning Processing]]_, Chapter 4: Variables
+* _[[Learning Processing]]_, Chapter 5: Conditionals
 
 ### Lecture
 
@@ -37,8 +37,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 6: Loops
-* _Learning Processing_, Chapter 7: Functions
+* _[[Learning Processing]]_, Chapter 6: Loops
+* _[[Learning Processing]]_, Chapter 7: Functions
 
 ### Lecture
 
@@ -56,8 +56,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 8: Objects
-* _Learning Processing_, Chapter 10: Algorithms
+* _[[Learning Processing]]_, Chapter 8: Objects
+* _[[Learning Processing]]_, Chapter 10: Algorithms
 
 ### Lecture
 
@@ -75,7 +75,7 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 11: Debugging
+* _[[Learning Processing]]_, Chapter 11: Debugging
 * Review the chapters already covered
 
 ### Lecture
@@ -89,7 +89,7 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 9: Arrays
+* _[[Learning Processing]]_, Chapter 9: Arrays
 
 
 ### Lecture
@@ -109,8 +109,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 13: Mathematics
-* _Learning Processing_, Chapter 14: Translation and Rotation
+* _[[Learning Processing]]_, Chapter 13: Mathematics
+* _[[Learning Processing]]_, Chapter 14: Translation and Rotation
 
 ### Lecture
 
@@ -130,8 +130,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 12: Libraries
-* _Learning Processing_, Chapter 15: Images
+* _[[Learning Processing]]_, Chapter 12: Libraries
+* _[[Learning Processing]]_, Chapter 15: Images
 
 ### Lecture
 
@@ -148,7 +148,7 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 17: Text
+* _[[Learning Processing]]_, Chapter 17: Text
 
 ### Lecture
 
@@ -166,8 +166,8 @@
 
 ### Readings
 
-* _Learning Processing_, Chapter 20: Sound
-* _Learning Processing_, Chapter 21: Exporting
+* _[[Learning Processing]]_, Chapter 20: Sound
+* _[[Learning Processing]]_, Chapter 21: Exporting
 
 ### Lecture
 
