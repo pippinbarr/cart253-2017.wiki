@@ -38,7 +38,7 @@ After completing this course, students should be able to:
 ## Key activities
 
 ### Textbook
-Each week, we will cover some number of chapters from Daniel Schiffman's excellent Processing textbook _Learning Processing_. Students will be expected to read assigned chapters and engage with the exercises in the book.
+Each week, we will cover some number of chapters from Daniel Schiffman's excellent Processing textbook _[[Learning Processing]]_. Students will be expected to read assigned chapters and engage with the exercises in the book.
 
 ### Lecture
 Each class will include time spent with the instructor running through the week's programming topics, showing examples, and doing live coding to illustrate ideas.
