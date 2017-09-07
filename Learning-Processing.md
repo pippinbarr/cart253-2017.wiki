@@ -1,0 +1,5 @@
+## The course textbook is [Learning Processing](http://learningprocessing.com/) by Daniel Shiffman.
+
+## It is [Available digitally on ScienceDirect via the Concordia library](http://clues.concordia.ca/search?/Xlearning+processing&SORT=D/Xlearning+processing&SORT=D&SUBKEY=learning+processing/1%2C1979%2C1979%2CB/frameset&FF=Xlearning+processing&SORT=D&1%2C1%2C).
+
+## You are _not required_ to do all the exercises in book, but it's a great idea and we will provide model solutions each week!
