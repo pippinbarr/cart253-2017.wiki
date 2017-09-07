@@ -27,9 +27,9 @@
 * Variables
 * Conditionals (including switch statements)
 
-### Weekly exercise 01
+### Weekly exercise 01 assigned
 
-* TBD
+* [[Exercise 01]]
 
 ---
 
