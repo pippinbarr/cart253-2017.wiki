@@ -1,3 +1,7 @@
+## [[Exercise 00]] - Welcome
+
+__Due:__ _Optional_ and _not graded_ and _not submitted_
+
 ## [[Exercise 01]] - Conditionals and variables
 
 __Due:__ After class, week of 25 September 2017
