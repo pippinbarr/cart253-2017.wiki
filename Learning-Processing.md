@@ -4,4 +4,4 @@
 
 ## You can choose whether to _read ahead_ for the lectures or to _read after_ the lecture is done, whichever suits you better.
 
-## You are _not required_ to do all the exercises in book, but it's a great idea and we will provide model solutions each week!
+## You are _not required_ to do all the exercises in the chapters we cover, but it's a great idea and we will provide model solutions each week!
