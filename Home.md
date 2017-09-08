@@ -1,4 +1,4 @@
-# CART 253 A/B: Creative Computation I : The Wiki
+# CART 253 | 2017 | Creative Computation I | The Wiki
 
 This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track of useful information for us all. Importantly, it's editable by everyone in the class (once you log into your GitHub account). Be kind.
 
