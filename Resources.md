@@ -15,6 +15,7 @@ Daniel Shiffman, the author of our textbook [[Learning Processing]] has produced
 ## Git and GitHub Tutorials
 
 - [[CART253 GitHub Desktop Introduction]] - An introduction to using GitHub Desktop for this class
+- [[CART253 File Management]] - Some guidelines for naming and managing your files for this class
 
 Although we won't need to use Git in a more sophisticated way than discussed above, here are some other resources if you want to know more:
 
