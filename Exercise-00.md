@@ -23,6 +23,20 @@ __Challenge:__ What if you wanted to make a drawing program that only draws one 
 // Exercise 00 code
 //
 // Code that does some symmetric drawing and colour changing.
+// And also introduces the idea of "comments" in programming.
+//
+// A "comment" is something your write in your code that is NOT part
+// of your instructions to the computer. It's not something the program
+// DOES, it's your EXPLAINING your code in plain language.
+//
+// What you are reading right now is all a comment.
+//
+// Maybe you've figured out that we write a comment by writing
+// two forward-slash characters, a space, and then whatever we
+// wanted to say about the program at that point.
+//
+// You can write comments anywhere, including at the END OF A LINE OF CODE.
+// This exercise code demonstrates the common uses of commenting.
 //
 // Notice that there is commenting at the top here which explains
 // the overall program, including giving it a title at the very top.
