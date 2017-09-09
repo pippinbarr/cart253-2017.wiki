@@ -25,8 +25,8 @@ cart253/
 
 Hopefully this is self-explanatory, but just in case:
 
-- `README.md` is the file you created in the [[CART253 GitHub Desktop Introduction]] and should contain a description (in Markdown) of what your repository it for (which is your coursework).
 - `exercises` is a folder that will contain a subfolder for each of the course's exercises. Inside each subfolder will be the files for that exercise (usually some `.pde` files from Processing, possibly along with images, etc.)
-- `midterm_project` is a folder that will contain your... midterm project!
 - `final_project` is a folder that will contain your... you guessed it, final project!
 - `learning_processing_exercises` is a folder that will contain subfolders for each chapter in [[Learning Processing]] for which you've attempted the exercises. This isn't mandatory, but if you do them you might as well keep them here.
+- `midterm_project` is a folder that will contain your... midterm project!
+- `README.md` is the file you created in the [[CART253 GitHub Desktop Introduction]] and should contain a description (in Markdown) of what your repository it for (which is your coursework).
