@@ -65,6 +65,8 @@ Students are _not_ expected to have any programming background at all. Instead, 
 
 GitHub will replace the Moodle for this course. You are on GitHub now! The course GitHub repository will contain example code, solutions to exercises in the textbook, a wiki with course information, and more. Students will be able to edit the wiki as well as register issues with GitHub's issue tracker as needed.
 
+Additionally, students will _use_ GitHub to save, track, and submit their coursework. We will address this officially in class, but if you want a head start see the [[CART253 GitHub Desktop Introduction]].
+
 
 ## Assignments and evaluation
 
