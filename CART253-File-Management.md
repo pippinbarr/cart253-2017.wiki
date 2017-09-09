@@ -1,6 +1,6 @@
 ## Introduction
 
-Having nicely organised files is a joy. Now that you have a git repository folder called `cart253` that you work out of, how should you organise the files and folders inside it? I'm glad you asked. By the _end_ of the course your folder should be organised like this:
+Having nicely organised files is a joy. Having nicely organised files is also considered a part of _participation_ in this course, which is part of your grade, which is also a joy. Now that you have a git repository folder called `cart253` that you work out of, how should you organise the files and folders inside it? I'm glad you asked. By the _end_ of the course your folder should be organised like this:
 
 ```
 cart253/
