@@ -27,13 +27,22 @@ __Challenge:__ What if you wanted to make a drawing program that only draws one 
 //
 // A "comment" is something your write in your code that is NOT part
 // of your instructions to the computer. It's not something the program
-// DOES, it's your EXPLAINING your code in plain language.
+// DOES. This means it has two main uses:
+//
+// - We use comments to EXPLAIN our program in plain language, but for
+//   ourselves and for other people who read our code
+// - We use comments to DISABLE lines of code in our program, so that we can
+//   temporarily run the program without those lines.
 //
 // What you are reading right now is all a comment.
 //
 // Maybe you've figured out that we write a comment by writing
-// two forward-slash characters, a space, and then whatever we
+// two forward-slash characters (e.g. //), a space, and then whatever we
 // wanted to say about the program at that point.
+//
+// You can also turn a line or selection into a comment by selecting
+// Edit > Comment/Uncomment from the menu or hitting Command-/ on a mac.
+// You can reverse that process by doing the same thing again.
 //
 // You can write comments anywhere, including at the END OF A LINE OF CODE.
 // This exercise code demonstrates the common uses of commenting.
