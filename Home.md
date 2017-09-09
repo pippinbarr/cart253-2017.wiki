@@ -7,7 +7,7 @@ This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track o
 ### [[Course Outline]] and [[Class Schedule]]
 ### [Slides](https://github.com/pippinbarr/cart253-2017/tree/master/slides)
 ### [[People]]
-### [[Tutorials]]
+### [[Resources]]
 ### [[Exercises]] and [[Assignments]]
 
 ## Problems?
