@@ -12,6 +12,10 @@
 * Introduction to GitHub
 * Introduction to Processing
 
+### Exercise 00 Assigned
+
+* [[Exercise 00]]
+
 ---
 
 ## Week 02
@@ -27,9 +31,13 @@
 * Variables
 * Conditionals (including switch statements)
 
-### Weekly exercise 01 assigned
+### Exercise 01 Assigned
 
 * [[Exercise 01]]
+
+### Midterm Project Assigned
+
+* TBA
 
 ---
 
@@ -46,7 +54,7 @@
 * Loops
 * Functions
 
-### Weekly exercise 02
+### Exercise 02 Assigned
 
 * TBD
 
@@ -65,7 +73,7 @@
 * Object-oriented programming
 * Algorithms and program design
 
-### Weekly exercise 03
+### Exercise 03 Assigned
 
 * TBD
 
@@ -96,11 +104,11 @@
 
 * Arrays
 
-### Weekly exercise 04
+### Exercise 04 Assigned
 
 * TBD
 
-### Mid-term project due today
+### Midterm Project due today
 
 
 ---
@@ -116,7 +124,7 @@
 
 * Mathematics, Translation and Rotation
 
-### Weekly exercise 05
+### Exercise 05 Assigned
 
 * TBD
 
@@ -138,7 +146,7 @@
 * Introduction to libraries
 * Images
 
-### Weekly exercise 06
+### Exercise 06 Assigned
 
 * TBD
 
@@ -154,7 +162,7 @@
 
 * Text
 
-### Weekly exercise 07
+### Exercise 07 Assigned
 
 * TBD
 
@@ -173,9 +181,10 @@
 
 * Sound and Exporting
 
-### Weekly exercise 8
+### Exercise 08 Assigned
 
 * TBD
+
 ---
 
 ## Week 11
