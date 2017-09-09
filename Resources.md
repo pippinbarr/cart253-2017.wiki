@@ -12,7 +12,7 @@ If you have a [CDA membership](http://www.concordia.ca/finearts/cda/membership.h
 
 Daniel Shiffman, the author of our textbook [[Learning Processing]] has produced a series of excellent [tutorial videos on Processing](https://www.youtube.com/user/shiffman/playlists?shelf_id=2&sort=dd&view=50) that may help supplement your learning.
 
-### Git and GitHub Tutorials
+## Git and GitHub Tutorials
 
 - [[CART253 GitHub Desktop Introduction]] - An introduction to using GitHub Desktop for this class
 
