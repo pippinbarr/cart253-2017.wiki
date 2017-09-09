@@ -81,7 +81,7 @@ Specific evaluation requirements will be provided when assigned.
       * Implementation
       * Artist's statement
 * Participation (20%)
-    * Participation includes attendance, asking questions, asking for help, contributing to discussions, editing the wiki to share ideas, participating in critiques, and coming to office hours (even if it's just to show off your work!)
+    * Participation includes attendance, asking questions, asking for help, contributing to discussions, editing the wiki to share ideas, participating in critiques, [organising your files properly](https://github.com/pippinbarr/cart253-2017/wiki/CART253-File-Management), and coming to office hours (even if it's just to show off your work!)
 
 
 ## French
