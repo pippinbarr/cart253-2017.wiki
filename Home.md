@@ -5,7 +5,7 @@ This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track o
 ## Contents
 
 ### [[Course Outline]], [[Course Philosophy]], and [[Class Schedule]]
-### [[Slides]]
+### [[Slides]] and [[Learning Processing]]
 ### [[People]]
 ### [[Resources]]
 ### [[Exercises]] and [[Assignments]]
