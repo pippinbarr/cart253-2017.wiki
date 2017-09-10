@@ -35,10 +35,6 @@
 
 * [[Exercise 01]]
 
-### Midterm Project Assigned
-
-* TBA
-
 ---
 
 ## Week 03
@@ -57,6 +53,10 @@
 ### Exercise 02 Assigned
 
 * TBD
+
+### Midterm Project Assigned
+
+* TBA
 
 ---
 
