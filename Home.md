@@ -4,7 +4,7 @@ This [[wiki|https://en.wikipedia.org/wiki/Wiki]] is largely here to keep track o
 
 ## Contents
 
-### [[Course Outline]] and [[Class Schedule]]
+### [[Course Outline]], [[Course Philosophy]], and [[Class Schedule]]
 ### [Slides](https://github.com/pippinbarr/cart253-2017/tree/master/slides)
 ### [[People]]
 ### [[Resources]]
