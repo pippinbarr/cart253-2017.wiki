@@ -63,7 +63,24 @@ You now have
 
 You will do all your work inside that folder, and you will use the repository listed in GitHub Desktop to _commit_ and _push_ your work.
 
+## Publishing your CART253 repository
+
+Right now your `cart253` repository _only exists on the local computer_. We want it to also exist on GitHub so that we are backing it up in the cloud (and so other people can see it and share in your amazing programming). To make it available on GitHub we have to "publish" it - we only have to do this _once_ when we make a new repository, so just once for this course!
+
+0. In GitHub Desktop, click on "Publish repository" at the top of the window
+0. Leave the name as `cart253`
+0. Add a description to the "Description" field that _includes your full name_, e.g. "Pippin Barr's CART253 repository!"
+0. _Deselect_ "Keep this code private" because we want the code to be _public_
+0. You don't need an "Organization", so ignore that
+0. Click on "Publish Repository"
+0. You'll see some stuff happening in the GitHub Desktop interface and eventually it will go back to normal
+0. Go to http://www.github.com/yourusername/ to see your account page on the site
+0. Click on the "Repositories" link at the top
+0. Now you'll see your beautiful `cart253` repository listed, click it
+0. Now you can see the GitHub version of your repository, including your `README.md` file!
+
 __Note!__ Because CDA deletes all local files on computers every night, it will _delete_ the `cart253` folder on your desktop each night. This is fine so long as you _commit_ your work each time you make an important change and  definitely at the end of your time in a CDA lab, and then _push_ your work to the remote repository on GitHub. That way, when you come back to work, you will be able to get your repository back and get back to work.
+
 
 ## Working, committing, and pushing
 
