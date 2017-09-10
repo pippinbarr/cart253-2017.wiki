@@ -79,8 +79,13 @@ Right now your `cart253` repository _only exists on the local computer_. We want
 0. Now you'll see your beautiful `cart253` repository listed, click it
 0. Now you can see the GitHub version of your repository, including your `README.md` file!
 
-__Note!__ Because CDA deletes all local files on computers every night, it will _delete_ the `cart253` folder on your desktop each night. This is fine so long as you _commit_ your work each time you make an important change and  definitely at the end of your time in a CDA lab, and then _push_ your work to the remote repository on GitHub. That way, when you come back to work, you will be able to get your repository back and get back to work.
+## CDA deletes everything
 
+Because CDA deletes all local files on computers every night, it will _delete_ the `cart253` folder on your desktop each night. 
+
+However, this is fine! You just need to make sure yo _commit_ your work each time you make an important change and  definitely at the end of your time in a CDA lab, and then _push_ your work to the remote repository on GitHub. That way, when you come back to work, you will be able to get your repository back and get back to work.
+
+Let's look at that now...
 
 ## Working, committing, and pushing
 
