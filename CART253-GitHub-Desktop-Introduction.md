@@ -22,7 +22,7 @@ In CART253 we use _GitHub_ to keep control of the files we use in programming. T
 
 ## Get a GitHub account
 
-0. Go to github.com
+0. Go to http://www.github.com
 0. Click on 'Sign up' at the top right
 0. Go through the signing up process
 0. Log in if you aren't already
@@ -31,7 +31,7 @@ In CART253 we use _GitHub_ to keep control of the files we use in programming. T
 
 GitHub provides a bunch of free stuff for students, worth having.
 
-0. Go to education.github.com
+0. Go to http://education.github.com
 0. Click on 'Get the pack'
 0. Go through the process
 
