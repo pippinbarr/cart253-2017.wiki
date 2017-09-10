@@ -15,7 +15,7 @@ Department of Design and Computation Arts
 [www.pippinbarr.com](http://www.pippinbarr.com/)  
 [@pippinbarr](http://www.twitter.com/pippinbarr/)
 
-Offices: EV 6.743 & 6.744  
+Offices: EV 6.743 & 6.745  
 Office hours: When?
 
 
