@@ -12,3 +12,8 @@ http://www.twitter.com/pippinbarr
 http://www.instagram.com/pippinbarr  
 
 # Section A
+
+Robin Psaila: r_psail@live.concordia.ca
+Repository: https://github.com/RPsaila/cart253
+
+# Section B
