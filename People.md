@@ -16,10 +16,6 @@ http://www.instagram.com/pippinbarr
 Robin Psaila: r_psail@live.concordia.ca
 Repository: https://github.com/RPsaila/cart253
 
-Marianne De Bonis
-
-debonismarianne@gmail.com
-
-Repository: https://github.com/Mdbeatz/cart253
+Marianne De Bonis: debonismarianne@gmail.com Repository: https://github.com/Mdbeatz/cart253
 
 # Section B
