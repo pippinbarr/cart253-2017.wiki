@@ -94,7 +94,7 @@ Students have the right to write assignments in French at Concordia. Pippin can 
 ## Policy
 
 * Late work of any kind will lose one letter grade per day late, beginning immediately after the deadline (e.g. if it is two days late, work that would have received a B would receive a C+)
-* Concordia University has an Academic Integrity Policy which must be followed.
+* Concordia University has an [Academic Integrity Policy](https://www.concordia.ca/students/academic-integrity.html) which must be followed.
 * It is departmental policy that three (3) unexcused absences results in failing the course.
 * It is class policy that being fifteen (15) or more minutes late without a reasonable excuse counts as an absence.
 
