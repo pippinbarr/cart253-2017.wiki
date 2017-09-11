@@ -28,4 +28,7 @@ Repository: https://github.com/jleaney/cart253
 I'm an exchange student from Melbourne, Australia majoring in game design!
 http://www.twitter.com/jacobjamesaus
 
+### Christopher Cenci: chriscenci@hotmail.com
+https://github.com/Cencu/CencuCart214
+
 # Section B
