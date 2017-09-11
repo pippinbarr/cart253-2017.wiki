@@ -31,4 +31,7 @@ http://www.twitter.com/jacobjamesaus
 ### Christopher Cenci: chriscenci@hotmail.com
 https://github.com/Cencu/CencuCart214
 
+### Jason Passalacqua: passalacqua_123@hotmail.com
+https://github.com/JasonPass/Cart253.git
+
 # Section B
