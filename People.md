@@ -32,6 +32,6 @@ http://www.twitter.com/jacobjamesaus
 https://github.com/Cencu/CencuCart214
 
 ### Jason Passalacqua: passalacqua_123@hotmail.com
-https://github.com/JasonPass/Cart253.git
+https://github.com/JasonPass/Cart253
 
 # Section B
