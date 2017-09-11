@@ -102,7 +102,7 @@ Students have the right to write assignments in French at Concordia. Pippin can 
 ## Costs
 
 * The compulsory per semester [departmental fee ($50)](https://stores.concordia.ca/usage-of-consumable-materials-at-d-cart-labs-and-equipment-borrowing-privileges-from-cda-197b1b.html) covering lab maintenance, workshops, and equipment borrowing privileges from the depot.
-* Students who plan to use the lab computers will need [a CDA account ($45)](https://stores.concordia.ca/supplies/fine-art-fees/cda-account-lab-fee.html).
+* Students who plan to use the lab computers will need [a CDA account ($45)](http://www.concordia.ca/finearts/cda/membership.html).
 * Generally speaking, all software used in class will be free
 * Where relevant, students are welcome to work with software not available at the university but will obviously need to purchase it for themselves.
 
