@@ -13,9 +13,13 @@ http://www.instagram.com/pippinbarr
 
 # Section A
 
-Robin Psaila: r_psail@live.concordia.ca
+### Robin Psaila: r_psail@live.concordia.ca
 Repository: https://github.com/RPsaila/cart253
 
-Marianne De Bonis: debonismarianne@gmail.com Repository: https://github.com/Mdbeatz/cart253
+### Marianne De Bonis: debonismarianne@gmail.com 
+Repository: https://github.com/Mdbeatz/cart253
+
+### Yasmine Roy: yasroy11@yahoo.com
+Repository: https://github.com/awesome2292/cart253
 
 # Section B
