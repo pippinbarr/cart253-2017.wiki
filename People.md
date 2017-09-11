@@ -24,6 +24,7 @@ Repository: https://github.com/awesome2292/cart253
 
 ### Jacob Leaney: jacobleaney@gmail.com
 Repository: https://github.com/jleaney/cart253
+
 I'm an exchange student from Melbourne, Australia majoring in game design!
 http://www.twitter.com/jacobjamesaus
 
