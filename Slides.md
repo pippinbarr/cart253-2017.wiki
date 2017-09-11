@@ -6,5 +6,5 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 ## 01 | Welcome
 
-- [01 | Welcome | Presentation Version](https://pippinbarr.github.io/cart253-2017/slides/01-Welcome/#1)
+- [01 | Welcome | Presentation](https://pippinbarr.github.io/cart253-2017/slides/01-Welcome/#1)
 - [01 | Welcome | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/01-Welcome)
