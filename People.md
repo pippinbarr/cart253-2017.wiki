@@ -44,3 +44,6 @@ Repository: https://github.com/weavingmemories/Cart253
 
 ### Lys Quintero: lysquintero.official@gmail.com
 Repository: https://github.com/LysQuintero/CART253.git
+
+### Codrin Tablan Negrei : kodrintxps@gmail.com
+Repository: https://github.com/Kodrin/cart253-2017
