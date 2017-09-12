@@ -38,3 +38,6 @@ https://github.com/JasonPass/Cart253
 https://github.com/sfba96/Cart253
 
 # Section B
+
+### Macey McCormick: mccormickmacey@gmail.com
+Repository: https://github.com/weavingmemories/Cart253
