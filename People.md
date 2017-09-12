@@ -50,3 +50,6 @@ Repository: https://github.com/Kodrin/cart253-2017
 
 ### Magi Merlin: magimerlinmp@gmail.com
 Repository: https://github.com/magimerlin/Cart-253
+
+### Gordon Gray: gmangray4@gmail.com
+Repository: https://github.com/Gmangray4/CART-253
