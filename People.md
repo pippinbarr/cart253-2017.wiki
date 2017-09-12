@@ -37,6 +37,9 @@ https://github.com/JasonPass/Cart253
 ### Sebastian Beltran: sfbedu@gmail.com
 https://github.com/sfba96/Cart253
 
+### Katie Chan: katie.chan559@gmail.com
+https://github.com/chan-katie/Cart253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
