@@ -1,6 +1,6 @@
 Who are these people involved in CART 253 A and B anyway?
 
-## Pippin Barr (instructor)
+## Pippin Barrrrrrrrr! (instructor)
 
 Repository: http://www.github.com/pippinbarr/  
 
