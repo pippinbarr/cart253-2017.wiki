@@ -34,4 +34,7 @@ https://github.com/Cencu/CencuCart214
 ### Jason Passalacqua: passalacqua_123@hotmail.com
 https://github.com/JasonPass/Cart253
 
+### Sebastian Beltran: sfbedu@gmail.com
+https://github.com/sfba96/Cart253
+
 # Section B
