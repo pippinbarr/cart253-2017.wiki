@@ -39,6 +39,9 @@ https://github.com/sfba96/Cart253
 
 # Section B
 
+### Alessia Signorino: signor.aless@gmail.com
+Repository: https://github.com/signorinoalessia/cart253
+
 ### Macey McCormick: mccormickmacey@gmail.com
 Repository: https://github.com/weavingmemories/Cart253
 
@@ -55,13 +58,9 @@ Repository: https://github.com/magimerlin/Cart-253
 Repository: https://github.com/Gmangray4/CART-253
 
 ### Andrea Mestre: andreamestre7258@gmail.com
-Repository: https://github.com/AndreaMinxy/C253
 
 ### Marie-Ève Cousineau : marie.evou@gmail.com
 Repository:
 
 ### Matteo Mannarino: matteomannarino@gmail.com
 Repository:
-
-### Will Graham-Simpkins: willior47@hotmail.com
-Repository: https://github.com/willior/one.git
