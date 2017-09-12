@@ -41,3 +41,6 @@ https://github.com/sfba96/Cart253
 
 ### Macey McCormick: mccormickmacey@gmail.com
 Repository: https://github.com/weavingmemories/Cart253
+
+### Lys Quintero: lysquintero.official@gmail.com
+Repository: https://github.com/LysQuintero
