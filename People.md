@@ -54,6 +54,9 @@ Repository: https://github.com/magimerlin/Cart-253
 ### Gordon Gray: gmangray4@gmail.com
 Repository: https://github.com/Gmangray4/CART-253
 
+### Andrea Mestre: andreamestre7258@gmail.com
+
+
 ### Marie-Ève Cousineau : marie.evou@gmail.com
 Repository:
 
