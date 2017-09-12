@@ -47,3 +47,6 @@ Repository: https://github.com/LysQuintero/CART253.git
 
 ### Codrin Tablan Negrei : kodrintxps@gmail.com
 Repository: https://github.com/Kodrin/cart253-2017
+
+### Magi Merlin: magimerlinmp@gmail.com
+Repository: https://github.com/magimerlin/Cart-253
