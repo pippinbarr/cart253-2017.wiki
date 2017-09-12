@@ -56,3 +56,6 @@ Repository: https://github.com/Gmangray4/CART-253
 
 ### Marie-Ève Cousineau : marie.evou@gmail.com
 Repository:
+
+### Matteo Mannarino: matteomannarino@gmail.com
+Repository:
