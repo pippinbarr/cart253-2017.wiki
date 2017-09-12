@@ -43,4 +43,4 @@ https://github.com/sfba96/Cart253
 Repository: https://github.com/weavingmemories/Cart253
 
 ### Lys Quintero: lysquintero.official@gmail.com
-Repository: https://github.com/LysQuintero
+Repository: https://github.com/LysQuintero/CART253.git
