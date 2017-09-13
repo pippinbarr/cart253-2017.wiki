@@ -76,3 +76,6 @@ Repository: https://github.com/emilywumontreal/CART253
 
 ### Hugo Carrion: hugo.carrion18@gmail.com
 Repository:
+
+### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
+Repository:
