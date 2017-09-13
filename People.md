@@ -70,3 +70,6 @@ Repository:
 
 ### Masha Krotkykh: masha.krotkykh@gmail.com
 Repository: https://github.com/masha-krotkykh/CART253
+
+### Xiaojie Wu: fennywu@msn.com
+Repository: https://github.com/emilywumontreal/CART253
