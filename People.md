@@ -74,5 +74,5 @@ Repository: https://github.com/masha-krotkykh/CART253
 ### Xiaojie Wu: fennywu@msn.com
 Repository: https://github.com/emilywumontreal/CART253
 
-###Hugo Carrion: hugo.carrion18@gmail.com
+### Hugo Carrion: hugo.carrion18@gmail.com
 Repository:
