@@ -67,3 +67,6 @@ Repository:
 
 ### Matteo Mannarino: matteomannarino@gmail.com
 Repository:
+
+### Masha Krotkykh: masha.krotkykh@gmail.com
+Repository: https://github.com/masha-krotkykh/CART253
