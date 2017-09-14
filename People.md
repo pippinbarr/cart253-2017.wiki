@@ -48,6 +48,9 @@ Repository: https://github.com/signorinoalessia/cart253
 ### Macey McCormick: mccormickmacey@gmail.com
 Repository: https://github.com/weavingmemories/Cart253
 
+### Catherine Weng: cat.weng97@gmail.com
+Repository: https://github.com/CatWeng/cart253
+
 ### Lys Quintero: lysquintero.official@gmail.com
 Repository: https://github.com/LysQuintero/CART253.git
 
