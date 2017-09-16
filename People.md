@@ -40,6 +40,9 @@ https://github.com/sfba96/Cart253
 ### Katie Chan: katie.chan559@gmail.com
 https://github.com/chan-katie/Cart253
 
+### Aniesha Sangarapillai: asangarapillai@gmail.com
+https://github.com/Aniesha08/CART253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
