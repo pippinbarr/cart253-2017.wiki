@@ -29,7 +29,8 @@ The focus this week is on understanding and using variables and conditionals for
 9. __Add a new conditional__ to the code that reacts to the user's input, e.g. you might want change the shape that is drawn based on where in the window the mouse is.
 10. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
 11. __Commit__ this change with a message explaining what you did.
-12. __You're done__!
+12. Don't forget to __push__ your repository to github.com either at the end or throughout
+13. __You're done__!
 
 
 ## Exercise Code
