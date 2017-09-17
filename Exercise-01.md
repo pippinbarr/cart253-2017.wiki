@@ -19,7 +19,7 @@ The focus this week is on understanding and using variables and conditionals for
 ## Exercise Steps
 
 1. If you haven't already, set up a GitHub account and create your CART 253 repository.
-2. Take the exercise code below and put it into a new Processing sketch called `exercise_01` and place it in your `exercises` folder in your local repository.
+2. Take the exercise code below and put it into a new Processing sketch called `exercise01` and place it in your `exercises` folder in your local repository.
 3. __Commit__ this change with a message like "Started exercise 01"
 4. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening.
 5. __Commit__ this change with a message like "Commented exercise code".
