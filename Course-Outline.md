@@ -16,7 +16,7 @@ Department of Design and Computation Arts
 [@pippinbarr](http://www.twitter.com/pippinbarr/)
 
 Offices: EV 6.743 & 6.745  
-Office hours: When?
+Office hours: Wednesdays, 15:00–17:00
 
 
 ## Description
