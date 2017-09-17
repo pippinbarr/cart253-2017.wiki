@@ -18,19 +18,19 @@ The focus this week is on understanding and using variables and conditionals for
 
 ## Exercise Steps
 
-1. If you haven't already, set up a GitHub account and create your CART 253 repository.
-2. Take the exercise code below and put it into a new Processing sketch called `exercise01` and place it in your `exercises` folder in your local repository.
-3. __Commit__ this change with a message like "Started exercise 01"
-4. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening.
-5. __Commit__ this change with a message like "Commented exercise code".
-6. __Add a new variable__ to the code and use it somewhere so that it changes and affects the visuals, e.g. you might want to add a `currentCircleSize` variable that changes over time, instead of the constant `CIRCLE_SIZE` that is used right now.
-7. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
-8. __Commit__ this change with a message explaining what you did.
-9. __Add a new conditional__ to the code that reacts to the user's input, e.g. you might want change the shape that is drawn based on where in the window the mouse is.
-10. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
-11. __Commit__ this change with a message explaining what you did.
-12. Don't forget to __push__ your repository to github.com either at the end or throughout
-13. __You're done__!
+0. If you haven't already, set up a GitHub account and create your CART 253 repository.
+0. Take the exercise code below and put it into a new Processing sketch called `exercise01` and place it in your `exercises` folder in your local repository.
+0. __Commit__ this change with a message like "Started exercise 01"
+0. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening.
+0. __Commit__ this change with a message like "Commented exercise code".
+0. __Add a new variable__ to the code and use it somewhere so that it changes and affects the visuals, e.g. you might want to add a `currentCircleSize` variable that changes over time, instead of the constant `CIRCLE_SIZE` that is used right now.
+0. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
+0. __Commit__ this change with a message explaining what you did.
+0. __Add a new conditional__ to the code that reacts to the user's input, e.g. you might want change the shape that is drawn based on where in the window the mouse is.
+0. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
+0. __Commit__ this change with a message explaining what you did.
+0. Don't forget to __push__ your repository to github.com either at the end or throughout
+0. __You're done__!
 
 
 ## Exercise Code
