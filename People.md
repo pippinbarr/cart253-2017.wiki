@@ -43,6 +43,9 @@ https://github.com/chan-katie/Cart253
 ### Aniesha Sangarapillai: asangarapillai@gmail.com
 https://github.com/Aniesha08/CART253
 
+### Cory Leigh: coryshallow@gmail.com
+https://github.com/tuggerfub/cart253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
