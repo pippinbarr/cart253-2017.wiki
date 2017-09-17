@@ -49,6 +49,9 @@ https://github.com/tuggerfub/cart253
 ### Sanjaya Weerasinghe: weerasinghesanjaya92@gmail.com
 https://github.com/sanjayawee/cart253
 
+### Benjamin Delorme: benjdelorme32@gmail.com
+https://github.com/BenjaminDelorme/cart253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
