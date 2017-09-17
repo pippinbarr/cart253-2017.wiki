@@ -46,6 +46,9 @@ https://github.com/Aniesha08/CART253
 ### Cory Leigh: coryshallow@gmail.com
 https://github.com/tuggerfub/cart253
 
+### Sanjaya Weerasinghe: weerasinghesanjaya92@gmail.com
+https://github.com/sanjayawee/cart253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
