@@ -1,11 +1,16 @@
-# DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT DRAFT
-
 # Exercise 01
 
 ## Logistics
 
 __Grade:__ 2.5% of final grade.  
-__Due:__ After class on week of 25 September 2017.
+__Deadline:__ End of class on week of 25 September 2017.
+
+### Submission
+
+- You _must_ have your github repository link listed under your name on the [[People]] page so that we can see your work (otherwise you'll fail the exercise)
+- You submit your exercises simply by _pushing_ them to github.com via GitHub Desktop so that they are visible online. 
+- We will only consider changes timestamped _before_ the deadline.
+- Your exercise must be in the [correct folder structure](https://github.com/pippinbarr/cart253-2017/wiki/CART253-File-Management) (e.g. this exercise should be in `exercises/exercise01/`)
 
 ## Exercise Focus
 
@@ -18,7 +23,7 @@ The focus this week is on understanding and using variables and conditionals for
 3. __Commit__ this change with a message like "Started exercise 01"
 4. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening.
 5. __Commit__ this change with a message like "Commented exercise code".
-6. __Add a new variable__ to the code and use it somewhere, e.g. you might want to add a `currentCircleSize` variable that changes over time, instead of the constant `CIRCLE_SIZE` that is used right now.
+6. __Add a new variable__ to the code and use it somewhere so that it changes and affects the visuals, e.g. you might want to add a `currentCircleSize` variable that changes over time, instead of the constant `CIRCLE_SIZE` that is used right now.
 7. Put __comments__ around the changes you have made to the code that say something like "**CHANGED**" followed by an explanation.
 8. __Commit__ this change with a message explaining what you did.
 9. __Add a new conditional__ to the code that reacts to the user's input, e.g. you might want change the shape that is drawn based on where in the window the mouse is.
@@ -80,11 +85,11 @@ void mousePressed() {
 
 Grading for exercises will consider the following categories equally:
 
-- Runs and does something new (other than the original code)
-- Meets the brief given
-- Well commented (both original and new code)
-- Good naming conventions for variables and functions (for new code)
-- Well structured, with new code added in sensible places in a sensible form
+- Runs and meets the specifics of the brief given
+- Has the minimum required commits and commit messages asked for
+- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting)
+- Has good naming conventions for variables and functions (for new code added)
+- Is well structured, with new code added in sensible places in a sensible form
 
 Each element is worth 20% of the grade for the exercise and will be graded as follows:
 
