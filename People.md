@@ -14,7 +14,7 @@ http://www.instagram.com/pippinbarr
 # Section A
 
 ### Rose Dufresne: rose.dufresne@outlook.com
-Repository: 
+Repository: hhtps://github.com/RoseDuf/cart253
 
 ### Marianne Vieulès: m.vieules@eesi.eu
 Repository: https://github.com/mariannevieules/CART253
