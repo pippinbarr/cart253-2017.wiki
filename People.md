@@ -69,7 +69,7 @@ https://github.com/Fiona-Stewart/cart253
 https://github.com/jessfillippelli/CART253
 
 ### Cody Gaudet: clothilde.gaudet@gmail.com
-Github page tba
+https://github.com/Cody1616/CART253
 
 ### Kelsey Wong: kl.wong@live.com
 http://www.github.com/kewong/CART253
