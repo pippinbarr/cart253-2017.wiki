@@ -71,7 +71,8 @@ https://github.com/jessfillippelli/CART253
 ### Cody Gaudet: clothilde.gaudet@gmail.com
 Github page tba
 
-
+### Kelsey Wong: kl.wong@live.com
+http://www.github.com/kewong/CART253
 
 # Section B
 
