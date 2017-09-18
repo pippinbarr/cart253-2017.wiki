@@ -62,6 +62,10 @@ https://github.com/Fiona-Stewart/cart253
 
 https://github.com/jessfillippelli/CART253
 
+### Cody Gaudet: clothilde.gaudet@gmail.com
+Github page tba
+
+
 
 # Section B
 
