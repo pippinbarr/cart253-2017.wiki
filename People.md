@@ -29,7 +29,7 @@ I'm an exchange student from Melbourne, Australia majoring in game design!
 http://www.twitter.com/jacobjamesaus
 
 ### Christopher Cenci: chriscenci@hotmail.com
-https://github.com/Cencu/CencuCart214
+https://github.com/Cencu/Chris-Cenci-Cart253
 
 ### Jason Passalacqua: passalacqua_123@hotmail.com
 https://github.com/JasonPass/Cart253
