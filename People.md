@@ -55,6 +55,10 @@ https://github.com/BenjaminDelorme/cart253
 ### Mariana Hernández: marianahp95@gmail.com
 https://github.com/marianahp95/cart253
 
+### Fiona Stewart: fnastewart@icloud.com
+https://github.com/Fiona-Stewart/cart253
+
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
