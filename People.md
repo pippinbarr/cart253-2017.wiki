@@ -58,7 +58,8 @@ https://github.com/marianahp95/cart253
 ### Fiona Stewart: fnastewart@icloud.com
 https://github.com/Fiona-Stewart/cart253
 
-jessica filippelli jessicafilippelli@outlook.com
+### Jessica Filippelli: jessicafilippelli@outlook.com
+
 https://github.com/jessfillippelli/CART253
 
 
