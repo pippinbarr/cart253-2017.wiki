@@ -13,6 +13,9 @@ http://www.instagram.com/pippinbarr
 
 # Section A
 
+### Marianne Vieulès: m.vieules@eesi.eu
+Repository: https://github.com/mariannevieules/CART253.git
+
 ### Robin Psaila: r_psail@live.concordia.ca
 Repository: https://github.com/RPsaila/cart253
 
