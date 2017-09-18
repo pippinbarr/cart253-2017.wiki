@@ -52,6 +52,9 @@ https://github.com/sanjayawee/cart253
 ### Benjamin Delorme: benjdelorme32@gmail.com
 https://github.com/BenjaminDelorme/cart253
 
+### Mariana Hernández: marianahp95@gmail.com
+https://github.com/marianahp95/cart253
+
 # Section B
 
 ### Alessia Signorino: signor.aless@gmail.com
