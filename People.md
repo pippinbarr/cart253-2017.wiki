@@ -121,7 +121,7 @@ Repository:
 Repository:
 
 ### Carmen Torre: ctorre3838@gmail.com
-Repository: https://github.com/mortebouse/CART-Processing-Class
+Repository: https://github.com/mortebouse/CART253
 
 ### Dougy Hérard: dougyherard@gmail.com
 Narrative adept mixing bunch of media including cinema, interactive/installation art and video games.
