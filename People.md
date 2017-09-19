@@ -115,7 +115,7 @@ Repository: https://github.com/emilywumontreal/CART253
 Repository:
 
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
-Repository:
+Repository: https://github.com/ahipsagh/cart253
 
 ### Nuha Elidrissi: nuha.jaghnane@gmail.com
 Repository:
