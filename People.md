@@ -126,3 +126,6 @@ Repository: https://github.com/dougher/cart253.git
 
 ### Chloé Fraïlé-Boudrault: chloe.fraile.boudreault@gmail.com
 Repository: https://github.com/ChloeBoudreault/CART253.git 
+
+### Emilie Lamoureux-Sproule: emilielamoureuxsproule@gmail.com
+Repository: https://github.com/EmilieLS/cart253
