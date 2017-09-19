@@ -144,3 +144,6 @@ Repository: https://github.com/badebi/cart253.git
 
 ### Gabriel Seamon: seamongabe@gmail.com
 Repository: https://github.com/gabeseamon/cart253
+
+### Raphaëlle Garcia: raphaellebobgarcia@gmail.com
+Repository: https://github.com/raphaellegarcia/cart253
