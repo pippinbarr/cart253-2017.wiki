@@ -117,7 +117,6 @@ Repository:
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
 Repository:
 
-
 ### Nuha Elidrissi: nuha.jaghnane@gmail.com
 Repository:
 
@@ -129,7 +128,7 @@ Narrative adept mixing bunch of media including cinema, interactive/installation
 Repository: https://github.com/dougher/cart253.git
 
 ### Chloé Fraïlé-Boudrault: chloe.fraile.boudreault@gmail.com
-Repository: https://github.com/ChloeBoudreault/CART253.git 
+Repository: https://github.com/ChloeBoudreault/CART-253.git 
 
 ### Emilie Lamoureux-Sproule: emilielamoureuxsproule@gmail.com
 Repository: https://github.com/EmilieLS/cart253
