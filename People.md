@@ -117,6 +117,10 @@ Repository:
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
 Repository:
 
+
+### Nuha Elidrissi: nuha.jaghnane@gmail.com
+Repository:
+
 ### Carmen Torre: ctorre3838@gmail.com
 Repository: https://github.com/mortebouse/CART-Processing-Class
 
