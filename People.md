@@ -129,3 +129,6 @@ Repository: https://github.com/ChloeBoudreault/CART253.git
 
 ### Emilie Lamoureux-Sproule: emilielamoureuxsproule@gmail.com
 Repository: https://github.com/EmilieLS/cart253
+
+### Nina Parenteau: ninaparenteau@yahoo.ca
+Repository: https://github.com/apanin/CART253
