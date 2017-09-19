@@ -117,8 +117,9 @@ Repository:
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
 Repository:
 
+
 ### Nuha Elidrissi: nuha.jaghnane@gmail.com
-Repository:https://github.com/Nuhaelidrissi/cart253
+Repository:
 
 ### Carmen Torre: ctorre3838@gmail.com
 Repository: https://github.com/mortebouse/CART-Processing-Class
@@ -138,3 +139,6 @@ Repository: https://github.com/apanin/cart253
 
 ### Will Graham-Simpkins: willior47@hotmail.com
 Repository: https://github.com/willior/cart253.git
+
+### Ebrahim Badawi (Ebby): ebi.badavi@yahoo.com
+Repository: TBD
