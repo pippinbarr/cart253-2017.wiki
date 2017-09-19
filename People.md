@@ -123,3 +123,6 @@ Repository: https://github.com/mortebouse/CART-Processing-Class
 ### Dougy Hérard: dougyherard@gmail.com
 Narrative adept mixing bunch of media including cinema, interactive/installation art and video games.
 Repository: https://github.com/dougher/cart253.git
+
+### Chloé Fraïlé-Boudrault: chloe.fraile.boudreault@gmail.com
+Repository: https://github.com/ChloeBoudreault/CART253.git 
