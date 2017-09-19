@@ -141,3 +141,6 @@ Repository: https://github.com/willior/cart253.git
 
 ### Ebrahim Badawi (Ebby): ebi.badavi@yahoo.com
 Repository: https://github.com/badebi/cart253.git
+
+### Gabriel Seamon: seamongabe@gmail.com
+Repository: https://github.com/gabeseamon/cart253
