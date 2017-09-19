@@ -135,7 +135,7 @@ Repository: https://github.com/ChloeBoudreault/CART253.git
 Repository: https://github.com/EmilieLS/cart253
 
 ### Nina Parenteau: ninaparenteau@yahoo.ca
-Repository: https://github.com/apanin/CART253
+Repository: https://github.com/apanin/cart253
 
 ### Will Graham-Simpkins: willior47@hotmail.com
 Repository: https://github.com/willior/cart253.git
