@@ -1,11 +1,12 @@
 Who are these people involved in CART 253 A and B anyway?
 
-## Pippin Barrrrrrrrr! (instructor)
+## Pippin Barr! (instructor)
 
 Repository: http://www.github.com/pippinbarr/  
 
 I'm an Assistant Professor in Design and Computation Arts. Maker of videogames. Writer of tweets. Drawer of museums. 
 
+EV 6.743 & EV 6.745  
 pippin.barr@gmail.com  
 http://www.pippinbarr.com/  
 http://www.twitter.com/pippinbarr  
