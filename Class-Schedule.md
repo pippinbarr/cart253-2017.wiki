@@ -107,7 +107,7 @@
 
 * TBD
 
-### Midterm Project due today
+### [[Midterm Project]] due today
 
 
 ---
