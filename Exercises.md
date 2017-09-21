@@ -6,7 +6,9 @@ __Due:__ _Optional_ and _not graded_ and _not submitted_
 
 __Due:__ After class, week of 25 September 2017
 
-## Exercise 02
+## [[Exercise 02]] - Functions and loops
+
+__Due:__ After class, week of 2 October 2017
 
 ## Exercise 03
 
