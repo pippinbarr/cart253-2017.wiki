@@ -22,9 +22,6 @@ The focus for this project is on _understanding_ and _modifying_ pre-existing ob
 
 ## Brief
 
-You are being provided with working code for classic Pong here:  
-http://www.github.com/pippinbarr/cart253-2017/midterm_project/pong/
-
 You have _five_ tasks to complete the project, each one involves editing and changing the existing code.
 
 0. Track and display the _score_
@@ -40,7 +37,7 @@ After completing these tasks you should end up with a version of _Pong_ signific
 
 The project code is available here:
 
-https://github.com/pippinbarr/cart253-2017/tree/master/midterm_project/
+https://github.com/pippinbarr/cart253-2017/tree/master/midterm_project
 
 The individual files are available, but it's probably easier to download the `.zip` file and use that, as it gives you all the files already organised in a folder.
 
