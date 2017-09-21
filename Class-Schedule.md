@@ -46,7 +46,6 @@
 
 ### Lecture
 
-* Working with GitHub branches
 * Loops
 * Functions
 
