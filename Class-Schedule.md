@@ -52,11 +52,11 @@
 
 ### Exercise 02 Assigned
 
-* TBD
+* [[Exercise 02]]
 
 ### Midterm Project Assigned
 
-* TBA
+* [[Midterm Project]]
 
 ---
 
