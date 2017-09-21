@@ -1,1 +1,7 @@
-This page will contain descriptions of the mid-term and final assignments once they're available, as well as links to your submissions.
+# [[Midterm Project]]
+
+__Due:__ End of class on week of Monday, 16 October 2017
+
+# Final Project
+
+TBA.
