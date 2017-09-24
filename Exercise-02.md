@@ -20,7 +20,7 @@ The focus this week is on understanding and using functions for organising code 
 
 0. Take the exercise code below and put it into a new Processing sketch called `exercise02` and place it in your `exercises` folder in your local repository.
 0. __Commit__ this change with a message like "Started exercise 02"
-0. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening.
+0. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening. __Note:__ This time you don't need to comment _every_ line. Instead, make sure you comment at the _top_ of the program to explain what it does (generally), at the _top_ of each function to explain what it does, and then on any lines that need explaining (perhaps if statements, for example, or anything slightly complex)
 0. __Commit__ this change with a message like "Commented exercise code".
 0. __Change__ how the ball reacts to hitting the paddle (maybe it could go faster, maybe it could change colour, maybe it could become invisible, maybe it could go in a random direction, ...)
 0. Add __comments__ to your change and include a comment that says __**CHANGED**__ so we can see where you've made changes
