@@ -13,3 +13,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [02 | What if? | Presentation](https://pippinbarr.github.io/cart253-2017/slides/02-What-if/#1)
 - [02 | What if? | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/02-What-if)
+
+## 03 | Loops and functions
+
+- [03 | Loops and functions | Presentation](https://pippinbarr.github.io/cart253-2017/slides/03-Loops-and-functions/#1)
+- [03 | Loops and functions | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/03-Loops-and-functions)
