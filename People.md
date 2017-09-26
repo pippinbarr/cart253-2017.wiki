@@ -148,3 +148,6 @@ Repository: https://github.com/gabeseamon/cart253
 
 ### Raphaëlle Garcia: raphaellebobgarcia@gmail.com
 Repository: https://github.com/raphaellegarcia/cart253
+
+### Danil Ulmashev: armros88@gmail.com
+https://github.com/DanilUlmashev/cart253
