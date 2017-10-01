@@ -74,7 +74,7 @@
 
 ### Exercise 03 Assigned
 
-* TBD
+* [[Exercise 03]]
 
 ---
 
