@@ -24,14 +24,14 @@ The focus this week is on understanding and using object oriented programming fo
 0. __Commit__ this change with a message like "Commented exercise code".
 0. __Change__ how the bouncer behaves when it hits a wall (maybe it could wrap around to the other side of the screen, maybe it could teleport to a random location, maybe it could move away at a different angle, ...)
 0. Add __comments__ to your change and also include a comment that says __**CHANGED**__ so we can see where you've made changes
-0. __Commit__ this change in GitHub Desktop with a __commit summary__ explaining of how you changed the ball behaviour
-0. __Add__ a new method to the `Bouncer` class that checks if the mouse is clicked in it and then changes it somehow (maybe it could move faster or slower while hovering, maybe it could teleport somewhere else, maybe it could change size). Add any _properties_ needed to make your new behaviour work.
+0. __Commit__ this change in GitHub Desktop with a __commit summary__ explaining how you changed the ball behaviour
+0. __Add__ a new method to the `Bouncer` class that checks if the mouse is clicked in it and then changes it somehow (maybe it could move faster or slower while hovering, maybe it could teleport somewhere else, maybe it could change size). Add any _properties_ needed to make your new behaviour work. Make sure you add a `mouseClicked()` function to the main program and call the `Bouncer`'s new method from there.
 0. Add __comments__ to explain your changes and include a comment that says __**CHANGED**__ wherever you made your changes
-0. __Commit__ your change with an explanation of the new behaviour your added
+0. __Commit__ this change in GitHub Desktop with a __commit summary__ explaining the new behaviour
 0. Don't forget to __push__ your repository to github.com either at the end or throughout
 0. __You're done__!
 
-__Challenge__: Can you make another class called something like `RandomMover` that has a shape that moves randomly around on the screen (not teleporting but choose a random direction to move in)? Maybe you could have it move like the `Bouncer` but choose a new direction to move every few seconds?
+__Challenge__: Can you make another class called something like `RandomMover` that has a shape that moves randomly around on the screen (not teleporting but choosing a random direction to move in)? Maybe you could have it move like the `Bouncer` but choose a new direction to move every few seconds?
 
 ## Exercise Code
 
