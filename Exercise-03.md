@@ -18,23 +18,20 @@ The focus this week is on understanding and using object oriented programming fo
 
 ## Exercise Steps
 
-0. Take the exercise code below and put it into a new Processing sketch called `exercise02` and place it in your `exercises` folder in your local repository.
-0. __Commit__ this change with a message like "Started exercise 02"
-0. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening. __Note:__ This time you don't need to comment _every_ line. Instead, make sure you comment at the _top_ of the program to explain what it does (generally), at the _top_ of each function to explain what it does, and then on any lines that need explaining (perhaps if statements, for example, or anything slightly complex)
+0. Take the exercise code below and put it into a new Processing sketch called `exercise03` and place it in your `exercises` folder in your local repository. (Note that there are _two files_ this time, so you'll need to add a tab called `Bouncer` and put the appropriate code in it too.)
+0. __Commit__ this change with a message like "Started exercise 03"
+0. Go through the code and make sure you understand how it works (run it too of course!), then __comment the code__ to prove that you understand what is happening. Make sure you comment at the _top_ of every file to explain what it does, at the _top_ of each function to explain what it does, and then above any lines that need explaining (explain if statements and loops, for example, or maths or anything slightly complex)
 0. __Commit__ this change with a message like "Commented exercise code".
-0. __Change__ how the ball reacts to hitting the paddle (maybe it could go faster, maybe it could change colour, maybe it could become invisible, maybe it could go in a random direction, ...)
-0. Add __comments__ to your change and include a comment that says __**CHANGED**__ so we can see where you've made changes
-0. __Commit__ this change with an explanation of how you changed the ball behaviour
-0. __Add__ a new loop anywhere in the code that changes how the game looks (maybe it draws multiple paddles up the screen based on the 'real' one, maybe it draws the paddle so it's made out of lots of little rectangles of different colours, maybe it draws multiple balls on the screen only one of which is the real one, ...)
-0. Add __comments__ to your change and include a comment that says __**CHANGED**__ wherever you made your changes
-0. __Commit__ your change with an explanation of how you used the loop
-0. __Add__ a new function to the program that checks some new situation for the ball (like `handleBallOffScreen()` does for example) and reacts to it (maybe it checks which quadrant of the screen the ball is in and sets its colour based on that, maybe it sets the ball's velocity based on how many times it has hit the paddle [you would need a new variable to track the number of hits for this!], ...). Make sure you __call__ the function from the the `updateBall()` function.
-0. Add __comments__ to your change and include a comment that says __**CHANGED**__ wherever you made your changes
-0. __Commit__ your change with an explanation of the function you added
+0. __Change__ how the bouncer behaves when it hits a wall (maybe it could wrap around to the other side of the screen, maybe it could teleport to a random location, maybe it could move away at a different angle, ...)
+0. Add __comments__ to your change and also include a comment that says __**CHANGED**__ so we can see where you've made changes
+0. __Commit__ this change in GitHub Desktop with a __commit summary__ explaining of how you changed the ball behaviour
+0. __Add__ a new method to the `Bouncer` class that checks if the mouse is clicked in it and then changes it somehow (maybe it could move faster or slower while hovering, maybe it could teleport somewhere else, maybe it could change size). Add any _properties_ needed to make your new behaviour work.
+0. Add __comments__ to explain your changes and include a comment that says __**CHANGED**__ wherever you made your changes
+0. __Commit__ your change with an explanation of the new behaviour your added
 0. Don't forget to __push__ your repository to github.com either at the end or throughout
 0. __You're done__!
 
-__Challenge__: Can you add a scoring system to the game? What should the player get points for? How do you track the points? How could you display the score? With text at the top? In a more creative way?
+__Challenge__: Can you make another class called something like `RandomMover` that has a shape that moves randomly around on the screen (not teleporting but choose a random direction to move in)? Maybe you could have it move like the `Bouncer` but choose a new direction to move every few seconds?
 
 ## Exercise Code
 
