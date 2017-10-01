@@ -10,7 +10,9 @@ __Due:__ After class, week of 25 September 2017
 
 __Due:__ After class, week of 2 October 2017
 
-## Exercise 03
+## [[Exercise 03]] - Objects
+
+__Due:__ After class, week of 9 October 2017
 
 ## Exercise 04
 
