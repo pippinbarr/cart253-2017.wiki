@@ -40,15 +40,15 @@ Now that we're dealing with object oriented programming, note that we will often
 `exercise03.pde`:
 
 ```java
-color backgroundColor = color(200,50,50);
+color backgroundColor = color(200,150,150);
 Bouncer bouncer;
 Bouncer bouncer2;
 
 void setup() {
   size(640,480);
   background(backgroundColor);
-  bouncer = new Bouncer(width/2,height/2,2,2,50,color(255,0,0,50),color(0,0,255,50));
-  bouncer2 = new Bouncer(width/2,height/2,-2,2,50,color(0,255,0,50),color(255,0,255,50));
+  bouncer = new Bouncer(width/2,height/2,2,2,50,color(150,0,0,50),color(255,0,0,50));
+  bouncer2 = new Bouncer(width/2,height/2,-2,2,50,color(0,0,150,50),color(0,0,255,50));
 }
 
 void draw() {
