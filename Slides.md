@@ -18,3 +18,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [03 | Loops and functions | Presentation](https://pippinbarr.github.io/cart253-2017/slides/03-Loops-and-functions/#1)
 - [03 | Loops and functions | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/03-Loops-and-functions)
+
+## 04 | Objects and style
+
+- [04 | Objects and style | Presentation](https://pippinbarr.github.io/cart253-2017/slides/04-Objects-and-style/#1)
+- [04 | Objects and style | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/04-Objects-and-style)
