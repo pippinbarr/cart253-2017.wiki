@@ -39,7 +39,7 @@ http://www.twitter.com/jacobjamesaus
 https://github.com/Cencu/Chris-Cenci-Cart253
 
 ### Jason Passalacqua: passalacqua_123@hotmail.com
-https://github.com/JasonPass/Cart253
+https://github.com/JasonPass/CART-253
 
 ### Sebastian Beltran: sfbedu@gmail.com
 https://github.com/sfba96/Cart253
