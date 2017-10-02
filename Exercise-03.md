@@ -2,7 +2,7 @@
 
 ## Logistics
 
-__Grade:__ 2.5% of final grade.  
+__Grade:__ 2.5% of final grade (see grading guidelines at bottom)  
 __Deadline:__ End of class on week of 9 October 2017.
 
 ### Submission
