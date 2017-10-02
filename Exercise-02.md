@@ -203,6 +203,6 @@ Grading for exercises will consider the following categories equally:
 
 Each element is worth 20% of the grade for the exercise and will be graded as follows:
 
-- You get 0% for non-submission or failure or poor attempt
-- You get 10% for clear effort and some success
-- You get 20% for meeting the requirement
+- Unacceptable (not submitted, not present, or just not good enough)
+- Good effort (not correct or not complete, but in the right direction)
+- Correct (correct or better than correct)
