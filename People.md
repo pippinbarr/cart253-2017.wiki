@@ -99,6 +99,7 @@ Repository: https://github.com/magimerlin/Cart-253
 Repository: https://github.com/Gmangray4/CART-253
 
 ### Andrea Mestre: andreamestre7258@gmail.com
+Repository: https://github.com/AndreaMinxy/C253
 
 ### Marie-Ève Cousineau : marie.evou@gmail.com
 Repository: https://github.com/evoucou/cart253
