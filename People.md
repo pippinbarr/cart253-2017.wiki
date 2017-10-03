@@ -114,7 +114,7 @@ Repository: https://github.com/masha-krotkykh/CART253
 Repository: https://github.com/emilywumontreal/CART253
 
 ### Hugo Carrion: hugo.carrion18@gmail.com
-Repository:
+Repository:https://github.com/hugocarrion/cart253
 
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
 Repository: https://github.com/ahipsagh/cart253
