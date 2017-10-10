@@ -23,3 +23,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [04 | Objects and style | Presentation](https://pippinbarr.github.io/cart253-2017/slides/04-Objects-and-style/#1)
 - [04 | Objects and style | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/04-Objects-and-style)
+
+## 05 | Debugging
+
+- [05 | Debugging | Presentation](https://pippinbarr.github.io/cart253-2017/slides/05-Debugging/#1)
+- [05 | Debugging | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/05-Debugging)
