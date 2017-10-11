@@ -93,7 +93,7 @@ Repository: https://github.com/LysQuintero/CART253.git
 Repository: https://github.com/Kodrin/cart253.git
 
 ### Magi Merlin: magimerlinmp@gmail.com
-Repository: https://github.com/magimerlin/Cart-253
+Repository: https://github.com/magimerlin/Cart253
 
 ### Gordon Gray: gmangray4@gmail.com
 Repository: https://github.com/Gmangray4/CART-253
