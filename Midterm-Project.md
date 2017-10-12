@@ -3,7 +3,7 @@
 ## Logistics
 
 __Grade:__ 15% of final grade.  
-__Deadline:__ End of class on week of Monday 16 October 2017.
+__Deadline:__ End of day on Wednesday, 18 October 2017
 
 ### Submission
 
