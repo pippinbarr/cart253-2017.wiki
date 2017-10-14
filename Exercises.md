@@ -14,7 +14,9 @@ __Due:__ After class, week of 2 October 2017
 
 __Due:__ After class, week of 9 October 2017
 
-## Exercise 04
+## [[Exercise 04]] - Arrays
+
+__Due:__ After class, week of 23 October 2017
 
 ## Exercise 05
 
