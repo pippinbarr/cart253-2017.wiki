@@ -192,7 +192,7 @@ Grading for exercises will consider the following categories equally:
 
 - Runs and meets the specifics of the brief given
 - Has the minimum required commits and commit messages asked for
-- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting)
+- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting). In this case this means answering the QUESTIONS in the code as well as commenting your new creature class well.
 - Has good naming conventions for variables and functions (for new code added)
 - Is well structured, with new code added in sensible places in a sensible form
 
