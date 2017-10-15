@@ -145,6 +145,20 @@ class Griddie {
     int yMoveType = floor(random(-1,2));
     x += size * xMoveType;
     y += size * yMoveType;
+    
+    // QUESTION: What are these if statements doing?
+    if (x < 0) {
+      x += width;
+    }
+    else if (x >= width) {
+      x -= width;
+    }
+    if (y < 0) {
+      y += height;
+    }
+    else if (y >= height) {
+      y -= height;
+    }
 
     // Update the Griddie's energy
     // Note that moveEnergy is negative, so this _loses_ energy
