@@ -103,9 +103,9 @@
 
 * Arrays
 
-### Exercise 04 Assigned
+### [[Exercise 04]] Assigned
 
-* TBD
+* [[Exercise 04]]
 
 ### [[Midterm Project]] due today
 
