@@ -28,3 +28,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [05 | Debugging | Presentation](https://pippinbarr.github.io/cart253-2017/slides/05-Debugging/#1)
 - [05 | Debugging | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/05-Debugging)
+
+## 06 | Arrays
+
+- [06 | Arrays | Presentation](https://pippinbarr.github.io/cart253-2017/slides/06-Arrays/#1)
+- [06 | Arrays | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/06-Arrays)
