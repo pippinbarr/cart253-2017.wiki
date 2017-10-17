@@ -124,9 +124,6 @@ Repository:https://github.com/hugocarrion/cart253
 ### Ariana Hipsagh: ani.ariane.hipsagh@gmail.com
 Repository: https://github.com/ahipsagh/cart253
 
-### Nuha Elidrissi: nuha.jaghnane@gmail.com
-Repository:
-
 ### Carmen Torre: ctorre3838@gmail.com
 Repository: https://github.com/mortebouse/CART253
 
