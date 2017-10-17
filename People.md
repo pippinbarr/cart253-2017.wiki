@@ -41,6 +41,11 @@ https://github.com/Cencu/Chris-Cenci-Cart253
 ### Jason Passalacqua: passalacqua_123@hotmail.com
 https://github.com/JasonPass/CART-253
 
+### Dougy Hérard: dougyherard@gmail.com
+Narrative adept mixing bunch of media including cinema, interactive/installation art and video games.
+Repository: https://github.com/dougher/cart253.git
+
+
 ### Sebastian Beltran: sfbedu@gmail.com
 https://github.com/sfba96/Cart253
 
@@ -124,10 +129,6 @@ Repository:
 
 ### Carmen Torre: ctorre3838@gmail.com
 Repository: https://github.com/mortebouse/CART253
-
-### Dougy Hérard: dougyherard@gmail.com
-Narrative adept mixing bunch of media including cinema, interactive/installation art and video games.
-Repository: https://github.com/dougher/cart253.git
 
 ### Chloé Fraïlé-Boudrault: chloe.fraile.boudreault@gmail.com
 Repository: https://github.com/ChloeBoudreault/CART-253.git 
