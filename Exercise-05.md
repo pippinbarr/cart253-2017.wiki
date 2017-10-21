@@ -14,13 +14,13 @@ __Deadline:__ End of class on week of 30 October 2017.
 
 ## Exercise Focus
 
-The focus this week is on starting with "nothing" and making a small interactive program using one of the "tricks" we learned about.
+The focus this week is on starting with "nothing" and making a small interactive program using one or more of the "tricks" we learned about.
 
 ## Brief
 
-Choose one or more of the "tricks" we looked at (such as `noise()`, trigonometry functions, `ArrayList`s, timers, or window resizing. Use your trick(s) to create a simple interactive experience that you think is an interesting use of that 'trick'.
+Choose one or more of the "tricks" we looked at (such as `noise()`, trigonometry functions, `ArrayList`, timers, or window resizing). Use your trick(s) to create a simple interactive experience that you think is an interesting use of that 'trick'.
 
-So you might take the "resizing" and "timer" ideas and make a little game where it asks you to resize the window to a specific size within a time limit. Or perhaps something similar where it gives dimensions and you have to resize the window to your best guess at those dimensions. Or perhaps a game where resizing the window is how you interact with it - like a version of Pong where making the window smaller in the y-axis moves the paddle up and making it larger in the y-axis moves the paddle down (with the rest of the game scaling to account for it).
+So you might take the "resizing" and "timer" ideas and make a little game where it asks you to resize the window to a specific size within a time limit. Or perhaps something similar where it gives dimensions and you have to resize the window to your best guess at those dimensions and you get points for accuracy. Or perhaps a game where resizing the window is how you interact with it - like a version of Pong where making the window smaller in the y-axis moves the paddle up and making it larger in the y-axis moves the paddle down (with the rest of the game scaling to account for it). Or maybe you use the "pets" from the `noise()` examples and create something like `Griddies` from last week except that they can roam freely around on the screen.
 
 The possibilities are literally endless here. Be playful!
 
