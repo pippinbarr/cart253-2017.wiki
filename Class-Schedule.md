@@ -123,9 +123,9 @@
 
 * Mathematics, Translation and Rotation
 
-### Exercise 05 Assigned
+### [[Exercise 05]] Assigned
 
-* TBD
+* [[Exercise 05]]
 
 ### Final project assigned
 
