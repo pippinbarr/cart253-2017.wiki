@@ -18,7 +18,9 @@ __Due:__ After class, week of 9 October 2017
 
 __Due:__ After class, week of 23 October 2017
 
-## Exercise 05
+## [[Exercise 05]] - Math Tricks
+
+__Due:__ After class, week of 30 October 2017
 
 ## Exercise 06
 
