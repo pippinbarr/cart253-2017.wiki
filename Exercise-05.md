@@ -14,22 +14,32 @@ __Deadline:__ End of class on week of 30 October 2017.
 
 ## Exercise Focus
 
+The focus this week is on starting with "nothing" and making a small interactive program using one of the "tricks" we learned about.
 
+## Brief
+
+Choose one or more of the "tricks" we looked at (such as `noise()`, trigonometry functions, `ArrayList`s, timers, or window resizing. Use your trick(s) to create a simple interactive experience that you think is an interesting use of that 'trick'.
+
+So you might take the "resizing" and "timer" ideas and make a little game where it asks you to resize the window to a specific size within a time limit. Or perhaps something similar where it gives dimensions and you have to resize the window to your best guess at those dimensions. Or perhaps a game where resizing the window is how you interact with it - like a version of Pong where making the window smaller in the y-axis moves the paddle up and making it larger in the y-axis moves the paddle down (with the rest of the game scaling to account for it).
+
+The possibilities are literally endless here. Be playful!
 
 ## Exercise Steps
 
-0. If you haven't already, __make the new creatures interact with the Griddies__ in some way that you find interesting
-0. __Commit__ this change with a message like "Added interaction between creatures" and a description of the interaction
-0. Don't forget to __push__ your repository to github.com either at the end or throughout
-0. __You're done__!
+Because there isn't a set piece of code the brief is more open, there are no explicit steps to follow. Nonetheless, remember that you should follow the basic process of:
 
+0. Write some code that achieves part of your overall program and comment it
+0. __Commit__ this code with a that describes what you added
+0. Repeat
+
+Then at the end (or throughout), don't forget to __push__ your repository to github.com
 
 ## Grading
 
 Grading for exercises will consider the following categories equally:
 
 - Runs and meets the specifics of the brief given
-- Has the minimum required commits and commit messages asked for
+- Has a suitable number of commits and commit messages (minimum five)
 - Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting). In this case this means answering the QUESTIONS in the code as well as commenting your new creature class well.
 - Has good naming conventions for variables and functions (for new code added)
 - Is well structured, with new code added in sensible places in a sensible form
