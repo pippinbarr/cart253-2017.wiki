@@ -33,3 +33,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [06 | Arrays | Presentation](https://pippinbarr.github.io/cart253-2017/slides/06-Arrays/#1)
 - [06 | Arrays | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/06-Arrays)
+
+## 07 | Math tricks
+
+- [07 | Math tricks | Presentation](https://pippinbarr.github.io/cart253-2017/slides/07-Math-tricks/#1)
+- [07 | Math tricks | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/07-Math-tricks)
