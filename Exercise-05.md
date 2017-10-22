@@ -26,13 +26,17 @@ The possibilities are literally endless here. Be playful!
 
 ## Exercise Steps
 
-Because there isn't a set piece of code the brief is more open, there are no explicit steps to follow. Nonetheless, remember that you should follow the basic process of:
+Because there isn't a set piece of code the brief is more open and there are no explicit steps to follow. However, it is perfectly fine to take code from the slides or other examples and modify it. Always make sure, however, that when you take code from somewhere else, you very clearly indicate that with comments that show which code has been found elsewhere, who wrote that code, and where you found it. You're also welcome to take code from past exercises and modify that (though, again, indicate where your _new_ code is within it).
+
+Remember, too, that you must follow the basic process of:
 
 0. Write some code that achieves part of your overall program and comment it
 0. __Commit__ this code with a that describes what you added
 0. Repeat
 
 Then at the end (or throughout), don't forget to __push__ your repository to github.com
+
+Don't write your entire exercise and then submit, break it into smaller commits. e.g. committing a pre-existing example, then adding one new function and committing, then adding a new class and committing, etc. You can't have _too many_ commits. You _can_ have too few.
 
 ## Grading
 
