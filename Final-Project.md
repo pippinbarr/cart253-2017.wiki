@@ -3,15 +3,17 @@
 ## Logistics
 
 __Grade:__ 45% of final grade.  
+
+__Concept and technical pitch:__ During class week of Monday, 30 October 2017
 __Presentation:__ During class week of Monday, 4 December 2017
 __Final submission:__ No later than 11:59PM on Sunday, 10 December 2017
 
 ### Submission
 
 - You _must_ have your github repository link listed under your name on the [[People]] page so that we can see your work (otherwise you'll fail the project)
-- You submit your exercises simply by _pushing_ them to github.com via GitHub Desktop so that they are visible online. 
+- You submit your project simply by _pushing_ it to github.com via GitHub Desktop so that it's visible online. 
 - We will only consider changes timestamped _before_ the deadline.
-- Your exercise must be in the [correct folder structure](https://github.com/pippinbarr/cart253-2017/wiki/CART253-File-Management) (e.g. this project should be in `final_project/`)
+- Your project must be in the [correct folder structure](https://github.com/pippinbarr/cart253-2017/wiki/CART253-File-Management) (e.g. this project should be in `final_project/`)
 
 ## Focus
 
@@ -27,9 +29,18 @@ For the Final Project you have two options:
 
 In both cases the expectation is that you will be using the knowledge you have gained throughout the course to create something interesting and interactive. Most importantly, _you_ should find what you're doing interesting, rather than trying to make something you imagine other people interesting. Also importantly, you need to be able to _explain_ what is interesting about what you make in your artist's statement.
 
-## Grading
+## Concept and technical pitch
 
-You will be graded on the following criteria for your work:
+The concept and technical pitch is worth 5% of your final grade. You will be asked in class (one on one) to briefly explain:
+
+0. One or more concepts you have for what you will build for your final project (that is, design ideas)
+0. Your initial ideas for how you will actually program these ideas - what structures you will need, what you already know that will help, what you will need to learn, etc.
+
+Make sure that you have notes, diagrams, and other materials that will help you to explain your planned work. Proper documentation of your early design process will contribute to your grade.
+
+## Project Grading
+
+The submitted project is worth 40% of your final grade. You will be graded on the following criteria for your work:
 
 _Implementation_ (50%)
 - Free of errors in the console
