@@ -127,7 +127,7 @@
 
 * [[Exercise 05]]
 
-### Final project assigned
+### [[Final Project]] assigned
 
 * Concept and technical pitch due next week
 
@@ -149,6 +149,8 @@
 
 * TBD
 
+### Final project concept and technical pitch due today
+
 ---
 
 ## Week 09
@@ -164,8 +166,6 @@
 ### Exercise 07 Assigned
 
 * TBD
-
-### Final project concept and technical pitch due today
 
 ---
 
