@@ -44,7 +44,7 @@ Grading for exercises will consider the following categories equally:
 
 - Runs and meets the specifics of the brief given
 - Has a suitable number of commits and commit messages (minimum five)
-- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting).
+- Is well commented (both original and new code) (see [Final Project Pong code](https://github.com/pippinbarr/cart253-2017/tree/master/final_project/Pong) for examples of commenting).
 - Has good naming conventions for variables and functions (for new code added)
 - Is well structured, with new code added in sensible places in a sensible form
 
