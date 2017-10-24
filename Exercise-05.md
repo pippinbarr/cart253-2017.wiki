@@ -3,7 +3,7 @@
 ## Logistics
 
 __Grade:__ 2.5% of final grade (see grading guidelines at bottom)  
-__Deadline:__ End of class on week of 30 October 2017.
+__Deadline:__ 11:59PM on the day of class on week of 30 October 2017.
 
 ### Submission
 
@@ -44,7 +44,7 @@ Grading for exercises will consider the following categories equally:
 
 - Runs and meets the specifics of the brief given
 - Has a suitable number of commits and commit messages (minimum five)
-- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting). In this case this means answering the QUESTIONS in the code as well as commenting your new creature class well.
+- Is well commented (both original and new code) (see [[Exercise 00]] for examples of commenting).
 - Has good naming conventions for variables and functions (for new code added)
 - Is well structured, with new code added in sensible places in a sensible form
 
