@@ -157,11 +157,12 @@
 
 ### Readings
 
-* _[[Learning Processing]]_, Chapter 17: Text
+* _[[Learning Processing]]_, Chapter 20: Sound
+* _[[Learning Processing]]_, Chapter 21: Exporting
 
 ### Lecture
 
-* Text
+* Sound and Exporting
 
 ### Exercise 07 Assigned
 
@@ -173,12 +174,11 @@
 
 ### Readings
 
-* _[[Learning Processing]]_, Chapter 20: Sound
-* _[[Learning Processing]]_, Chapter 21: Exporting
+* _[[Learning Processing]]_, Chapter 17: Text
 
 ### Lecture
 
-* Sound and Exporting
+* Text
 
 ### Exercise 08 Assigned
 
