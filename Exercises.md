@@ -24,7 +24,7 @@ __Due:__ After class, week of 30 October 2017
 
 ## [[Exercise 06]] - Images
 
-__Due:__ 11:59PM, 8 November 2017 
+__Deadline:__ 11:59PM on the day of class on week of 6 November 2017.
 
 ## Exercise 07
 
