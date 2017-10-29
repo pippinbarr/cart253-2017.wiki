@@ -22,7 +22,9 @@ __Due:__ After class, week of 23 October 2017
 
 __Due:__ After class, week of 30 October 2017
 
-## Exercise 06
+## [[Exercise 06]] - Images
+
+__Due:__ 11:59PM, 8 November 2017 
 
 ## Exercise 07
 
