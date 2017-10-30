@@ -38,3 +38,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [07 | Math tricks | Presentation](https://pippinbarr.github.io/cart253-2017/slides/07-Math-tricks/#1)
 - [07 | Math tricks | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/07-Math-tricks)
+
+## 08 | Images
+
+- [08 | Images | Presentation](https://pippinbarr.github.io/cart253-2017/slides/08-Images/#1)
+- [08 | Images | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/08-Images)
