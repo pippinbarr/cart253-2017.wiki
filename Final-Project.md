@@ -4,7 +4,7 @@
 
 __Grade:__ 45% of final grade.  
 
-__Concept and technical pitch:__ During class week of Monday, 30 October 2017  
+__Concept and technical pitch:__ End of class week of Monday, 6 November 2017  
 __Presentation:__ During class week of Monday, 4 December 2017  
 __Final submission:__ No later than 11:59PM on Sunday, 10 December 2017
 
@@ -31,12 +31,17 @@ In both cases the expectation is that you will be using the knowledge you have g
 
 ## Concept and technical pitch
 
-The concept and technical pitch is worth 5% of your final grade. You will be asked in class (one on one) to briefly explain:
+The concept and technical pitch is worth 5% of your final grade. If you have multiple different big ideas for the project, pick _one_ to write about. If you have multiple small ideas, like different versions of Pong, write about them all, as you would end up making them for the project. 
 
-0. One or more concepts you have for what you will build for your final project (that is, design ideas)
-0. Your initial ideas for how you will actually program these ideas - what structures you will need, what you already know that will help, what you will need to learn, etc.
+The pitch should be a short (2-5 page) document with the following sections:
 
-Make sure that you have notes, diagrams, and other materials that will help you to explain your planned work. Proper documentation of your early design process will contribute to your grade.
+- _Summary_. A summary of your project idea and its design - what will the user/player experience be? What will it look like? What will happen? How do you interact with it?
+- _Media_. Include images of your design process, including sketches, mockups in Photoshop, screenshots of prototypes. The images should have captions that explain what they are and how they relate to the project.
+- _Inspirations_. If your project is based on some other media you've seen, include some images and text about that inspiration and how your project relates to it, especially in terms of the _interactive_ nature of your project rather than just visual or audio inspiration.
+- _Technical approach_. Outline the programming concepts/techniques we've learned that you think you will need to complete your project. (e.g. what classes will you need to define, will you need collisions?, how will you control an avatar if you have one, will you use `noise()` for something, will you use colour detection with the webcam?, etc.)
+- _Technical research_. If you need technical ideas that you don't know about yet, do some (quick) research into libraries or existing code that might help you achieve your goals. List websites or libraries that you think will help and how they will help.
+
+The document should be a PDF called `pitch.pdf` included in the `final_project` folder of your repository.
 
 ## Project Grading
 
