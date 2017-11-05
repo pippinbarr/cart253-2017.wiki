@@ -20,7 +20,7 @@ Play with sound generation and/or sound input.
 
 Choose _one_ of the two options:
 
-__Option one__: create a small program that generates music based on user input through the mouse/keyboard/webcam. For example, you might use the Bouncer class and have a Bouncer make a sound when it bounces off the window. If you let the user add Bouncers to the scene, they could use them to compose music! Or you might create a program that takes an image as input and turns it into music by translating the colours of pixels into tones played by an oscillator.
+__Option one__: create a small program that generates music based on input through the mouse/keyboard/webcam/image/something. For example, you might use the Bouncer class and have a Bouncer make a sound when it bounces off the window. If you let the user add Bouncers to the scene, they could use them to compose music! Or you might create a program that takes an image as input and turns it into music by translating the colours of pixels into tones played by an oscillator.
 
 __Option two__: create a small program that reacts to user input through the microphone. For example, you might use the Griddies code and add the idea that a Griddie gains energy when the user creates high-pitched noises. Or you might have a version of Pong where the paddles move faster or slower based on how loud the input into the microphone is.
 
