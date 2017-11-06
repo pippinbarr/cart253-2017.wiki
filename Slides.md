@@ -46,5 +46,5 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 ## 09 | Sound
 
-- [09 | Sound | Presentation](https://pippinbarr.github.io/cart253-2017/slides/08-Sound/#1)
+- [09 | Sound | Presentation](https://pippinbarr.github.io/cart253-2017/slides/09-Sound/#1)
 - [09 | Sound | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/09-Sound)
