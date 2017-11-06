@@ -145,7 +145,7 @@
 * Introduction to libraries
 * Images
 
-### Exercise 06 Assigned
+### [[Exercise 06]] Assigned
 
 * TBD
 
@@ -164,7 +164,7 @@
 
 * Sound and Exporting
 
-### Exercise 07 Assigned
+### [[Exercise 07]] Assigned
 
 * TBD
 
