@@ -86,7 +86,7 @@ http://www.github.com/kewong/CART253
 Repository: https://github.com/signorinoalessia/cart253
 
 ### Macey McCormick: mccormickmacey@gmail.com
-Repository: https://github.com/weavingmemories/Cart253
+Repository: https://github.com/weavingmemories/Cart253-2
 
 ### Catherine Weng: cat.weng97@gmail.com
 Repository: https://github.com/CatWeng/cart253
