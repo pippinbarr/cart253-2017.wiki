@@ -180,7 +180,7 @@
 
 * Text
 
-### Exercise 08 Assigned
+### [[Exercise 08]] Assigned
 
 * TBD
 
