@@ -30,4 +30,6 @@ __Deadline:__ 11:59PM on the day of class on week of 6 November 2017.
 
 __Deadline:__ 11:59PM on the day of class on week of 13 November 2017.
 
-## Exercise 08
+## [[Exercise 08]] - Prototype
+
+__Deadline:__ 11:59PM on the day of class on week of 20 November 2017.
