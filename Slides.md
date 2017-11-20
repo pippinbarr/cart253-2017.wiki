@@ -53,3 +53,8 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [10 | Text+ | Presentation](https://pippinbarr.github.io/cart253-2017/slides/10-Text-plus/#1)
 - [10 | Text+ | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/10-Text-plus)
+
+## 11 | Other worlds
+
+- [11 | Other worlds | Presentation](https://pippinbarr.github.io/cart253-2017/slides/11-Other-worlds/#1)
+- [11 | Other worlds | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/11-Other-worlds)
