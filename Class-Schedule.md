@@ -194,7 +194,9 @@ _None_
 
 ### Lecture
 
-_None_
+* Other worlds (looking at JavaScript)
+
+### No exercise
 
 ---
 
@@ -207,6 +209,8 @@ _None_
 ### Lecture
 
 _None_
+
+### No exercise
 
 ---
 
