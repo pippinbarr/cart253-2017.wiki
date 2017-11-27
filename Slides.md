@@ -58,3 +58,9 @@ When viewing the presentation version you can press `P` to view presenter notes,
 
 - [11 | Other worlds | Presentation](https://pippinbarr.github.io/cart253-2017/slides/11-Other-worlds/#1)
 - [11 | Other worlds | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/11-Other-worlds)
+
+## 12 | Final studio
+
+- [12 | Final studio | Presentation](https://pippinbarr.github.io/cart253-2017/slides/12-Final-studio/#1)
+- [12 | Final studio | Presentation Source](https://github.com/pippinbarr/cart253-2017/tree/master/slides/12-Final-studio)
+
