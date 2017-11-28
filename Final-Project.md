@@ -6,7 +6,7 @@ __Grade:__ 45% of final grade.
 
 __Concept and technical pitch:__ End of class week of Monday, 6 November 2017  
 __Presentation:__ During class week of Monday, 4 December 2017  
-__Final submission:__ No later than 11:59PM on Sunday, 10 December 2017
+__Final submission__: No later than 11:59PM on Wednesday, 13 December 2017
 
 ### Submission
 
