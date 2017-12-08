@@ -43,6 +43,10 @@ The pitch should be a short (2-5 page) document with the following sections:
 
 The document should be a PDF called `pitch.pdf` included in the `final_project` folder of your repository.
 
+## Artist's Statement
+
+The submitted project should have an "artist's statement" in the commenting at the top of the main program file. That statement should explain what is interesting and creative about the program you have created. That can include specifically interesting coding techniques you used as well as how you designed your work based on the programming knowledge you gained over the course. Your writing here will be used to help assess the "creativity" portion of the grade, so focus on explaining how you were creative! The statement doesn't need to be any longer than 500 words.
+
 ## Project Grading
 
 The submitted project is worth 40% of your final grade. You will be graded on the following criteria for your work:
